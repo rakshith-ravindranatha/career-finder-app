@@ -29,6 +29,9 @@ A personal job-monitoring tool that scrapes French job boards daily and presents
 - FR / EN language switcher
 - One-click manual scan trigger (requires `server.py` running locally)
 
+<img width="1920" height="4414" alt="image" src="https://github.com/user-attachments/assets/73ae0a6d-a741-42ed-92df-5e43d671c00e" />
+
+
 ## Project structure
 
 ```
